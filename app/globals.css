@@ -2,6 +2,7 @@
 @import "tw-animate-css";
 body {
   background-color: #000319;
+  scroll-behavior: smooth;
 }
 
 :root {

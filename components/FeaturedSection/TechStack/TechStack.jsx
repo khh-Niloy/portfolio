@@ -121,7 +121,7 @@ export default function TechStack() {
   ];
 
   return (
-    <div className="px-5 pb-5 pt-3">
+    <div className="px-5 pb-5 pt-3 text-white">
       <div className="flex lg:flex-row flex-col justify-between">
         <h1 className="text-2xl font-semibold mb-4">Skills</h1>
         <div className="text-sm flex items-center md:mb-0 mb-8">

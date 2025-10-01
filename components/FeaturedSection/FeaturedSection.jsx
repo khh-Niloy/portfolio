@@ -9,7 +9,26 @@ import TechStack from "./TechStack/TechStack";
 
 export default function FeaturedSection() {
   return (
-    <div
+    <>
+
+    <div className="w-full mx-auto gap-3 flex mt-20">
+        <div className="w-1/2">
+        <ProjectImages />
+        </div>
+
+        <div className="w-1/2 flex flex-col gap-5">
+          <SocialLinks />
+          <Education />
+        </div>
+    </div>
+
+    <div>
+      <TechStack/>
+    </div>
+
+
+
+    {/* <div
       className="grid xl:grid-cols-12 xl:grid-rows-12 lg:grid-cols-12 lg:grid-rows-10
    w-full mx-auto gap-5"
     >
@@ -86,6 +105,7 @@ export default function FeaturedSection() {
         />
         <SocialLinks />
       </div>
-    </div>
+    </div> */}
+    </>
   );
 }

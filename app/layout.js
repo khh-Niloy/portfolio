@@ -1,6 +1,7 @@
 import { Inter } from "next/font/google";
 import "./globals.css";
 import { Toaster } from "react-hot-toast";
+import { NavbarDemo } from "@/components/NavbarDemo";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -17,6 +18,7 @@ export default function RootLayout({ children }) {
   return (
     <html data-theme="light" lang="en" className={inter.variable}>
       <body className="antialiased">
+        <NavbarDemo />
         {children}
         <Toaster position="top-center" reverseOrder={false} />
       </body>
